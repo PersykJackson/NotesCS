@@ -1,0 +1,9 @@
+.noteEditor {
+    flex: 1;
+    height: 100%;
+    overflow: auto;
+
+    > :first-child {
+        height: 100%;
+    }
+}
